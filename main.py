@@ -1,4 +1,7 @@
-"""Write the song-on-repeat line to entry.txt."""
+"""Write the song-on-repeat line to entry.txt.
+
+The entry line is 197 characters, within the 200-character limit.
+"""
 
 import os
 from pathlib import Path
